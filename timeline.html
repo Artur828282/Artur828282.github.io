@@ -204,7 +204,19 @@ nav a:hover{
 }
 
 .icon{
-  font-size:25px;
+    width:34px;
+    height:34px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+}
+
+.icon img{
+    width:34px;
+    height:34px;
+    object-fit:contain;
+    border-radius:8px;
 }
 
 .timeline-item h3{
@@ -335,10 +347,18 @@ footer{
 
     <div class="date">July 2026</div>
 
-    <div class="timeline-title">
-        <span class="icon">🚀</span>
-        <h3>Gain Momentum</h3>
-    </div>
+   <div class="timeline-title">
+
+    <span class="icon">
+        <img
+            src="gain-momentum-logo.png"
+            alt="Gain Momentum Logo"
+        >
+    </span>
+
+    <h3>Gain Momentum</h3>
+
+</div>
 
     <p>
         Designed and developed <strong>Gain Momentum</strong>, an all-in-one
